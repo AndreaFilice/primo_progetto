@@ -41,7 +41,10 @@ INSTALLED_APPS = [
     'prima_app',
     "seconda_app",
     "prova_pratica_1_B",
-    "news"
+    "news",
+    "forms_app",
+    "crispy_forms",
+    "crispy_bootstrap4"
 ]
 
 MIDDLEWARE = [
@@ -59,7 +62,7 @@ ROOT_URLCONF = 'primo_progetto.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [os.path.join(BASE_DIR, 'prima_app/templates/prima_app'), os.path.join(BASE_DIR, 'primo_progetto/templates'), os.path.join(BASE_DIR, 'seconda_app/templates/seconda_app'), os.path.join(BASE_DIR, 'prova_pratica_1_B/templates'), os.path.join(BASE_DIR, 'news/templates')],
+        'DIRS': [os.path.join(BASE_DIR, 'prima_app/templates/prima_app'), os.path.join(BASE_DIR, 'primo_progetto/templates'), os.path.join(BASE_DIR, 'seconda_app/templates/seconda_app'), os.path.join(BASE_DIR, 'prova_pratica_1_B/templates'), os.path.join(BASE_DIR, 'news/templates'), os.path.join(BASE_DIR, 'forms_app/templates')],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
@@ -72,7 +75,8 @@ TEMPLATES = [
 ]
 
 WSGI_APPLICATION = 'primo_progetto.wsgi.application'
-
+CRISPY_TEMPLATE_PACK = 'bootstrap4'
+CRISPY_ALLOWED_TEMPLATE_PACKS = "bootstrap4"
 
 # Database
 # https://docs.djangoproject.com/en/6.1/ref/settings/#databases
